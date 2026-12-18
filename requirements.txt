@@ -1,0 +1,5 @@
+aiogram>=3.10,<4
+pandas
+openpyxl
+tzdata
+pytest
